@@ -1,3 +1,5 @@
+See [README](https://github.com/tmandry/raft-in-rust) for how to bring up a cluster.
+
 Format: Action; expected outcome
 
 - Spin up new cluster; one leader is selected
