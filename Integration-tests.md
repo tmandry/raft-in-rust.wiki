@@ -13,3 +13,5 @@ Format: Action; expected outcome
 - In a cluster with changes applied, bring up a (stale) node with short timeout; one leader should be selected, and it should have all confirmed changes
 - Bring down nodes, but keep a majority up; cluster should behave normally (sans warnings/errors about RPC failures)
 - Bring down enough nodes to prevent consensus; new changes should fail
+
+Attempt tests with both even and odd number of nodes
